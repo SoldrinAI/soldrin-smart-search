@@ -4,14 +4,14 @@
 
 SoldrinAI Smart Search lets anyone upload a CSV or Excel file and search it in plain language. Searching for *"someone who works with animals"* finds the veterinarian and the dog trainer, even though neither row contains those words. Exact terms such as names, IDs and countries still match precisely, because every query blends meaning with keywords.
 
-## Product overview
+## Project overview
 
 | | |
 |---|---|
-| **Who it's for** | Teams and individuals who live in spreadsheets: sales lists, CRM exports, catalogues, HR sheets, survey results. |
+| **Use case** | Searching tabular data in plain language: contact lists, catalogues, HR sheets, survey results. |
 | **The problem** | Ctrl+F only finds exact words. Filters need you to know the column and the value. |
 | **The experience** | Enter your details, drop in a file, ask a question, and get ranked rows with a match score. |
-| **Privacy** | Uploaded files are processed in memory and never stored. Only the visitor's first name and mobile number are recorded, so the team can follow up. |
+| **Privacy** | Uploaded files are processed in memory and never stored. Only the visitor's first name and mobile number are recorded for demo usage logging. |
 | **Cost to run** | No GPU, no vector database, no paid AI API. It runs on Vercel serverless functions. |
 
 ### User journey
@@ -119,4 +119,4 @@ Push to GitHub, then in Vercel choose **Add New → Project**, import the repo a
 - Ideas: larger files via chunked upload, saved indexes with an optional vector store, column weighting, and multilingual models.
 
 ## Contact
-Questions or want something like this built for your data? [Chat on WhatsApp](https://wa.me/919833644917?text=Hi%2C%20I%20found%20SoldrinAI%20Smart%20Search%20on%20GitHub) or find me on [LinkedIn](https://www.linkedin.com/in/yaohan-fernandes/).
+Built by Yaohan Fernandes as part of [SoldrinAI Portfolio](https://www.soldrinai.com/projects/smart-search). Connect on [WhatsApp](https://wa.me/917977382652?text=Hi%20Yaohan%2C%20I%20found%20Smart%20Search%20on%20GitHub) or [LinkedIn](https://www.linkedin.com/in/yaohan-fernandes/).
